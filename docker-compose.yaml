@@ -7,8 +7,8 @@ services:
     ports:
       - "8761:8761"
     networks:
-      - app-network
+      - fcs-network
 
 networks:
-  app-network:
-    driver: bridge
+  fcs-network:
+    external: true
