@@ -1,0 +1,14 @@
+services:
+  eureka-server:
+    build:
+      context: .
+      dockerfile: DockerfileMultiStages
+    container_name: fcs-eureka-server
+    ports:
+      - "8761:8761"
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
